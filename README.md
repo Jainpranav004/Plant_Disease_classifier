@@ -9,7 +9,7 @@ A simple image classification app that detects plant diseases using a MobileNetV
 - `model.keras` — Keras model file (alternate or exported model).
 - `plant-disease-detection-using-mobilenetv2.ipynb` — Notebook with model training and evaluation.
 - `plantDisease.ipynb` — Additional notebook for experiments and demos.
-- `requirements.txt` — Python dependencies.
+- `requirements.txt` — Python dependencies. 
 
 ## Requirements
 
